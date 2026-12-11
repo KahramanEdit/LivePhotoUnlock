@@ -1,0 +1,7 @@
+build_apk/
+classes/
+out/
+errs/
+*.apk
+*.dex
+*.jks
