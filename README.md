@@ -25,30 +25,26 @@ camera process. No APK, system file or native library is modified.
 * **No official toggle:** The UI never exposes the switch.
 * **Reversible:** Disable the module in LSPosed and restart the camera.
 
-## ⚙️ What Was Patched / How It Works
-### Hook target: cn.nubia.camera.nubiacameraconfig.Config
-Three boolean methods are forced to return true:
+## ⚙️ How It Works
+The camera app reads its feature switches from a runtime config object. This module
+intercepts that feature check inside the camera process only and reports the Live Photo
+switches as enabled.
 
-| Method | Result |
-|---|---|
-| hasLivePhoto() | true |
-| hasLivePhotoInFullSizeMode() | true |
-| hasLivePhotoPrettyMutex() | true |
-
-* Xposed API 82 entry point, works on LSPosed (Vector).
-* Hook callbacks are named static classes (d8 NPE on anonymous classes).
+* LSPosed (Vector) module, Xposed API 82 entry point.
+* Scope limited to the stock camera package.
+* Nothing is written to disk or to the APK.
 
 ## ✨ Key Changes Summary
 | Component | Stock | This Project |
 |---|---|---|
 | Live Photo toggle | Hidden | Visible |
-| Config flags | Config-map lookup | Forced true |
+| Feature flags | Config-map lookup | Forced on |
 | APK / native / filesystem | - | Not modified |
 
 ## ✅ Verification
 Tested by the author on RedMagic 11 Pro (NX809J), Android 16:
 
-* Module recognised by LSPosed, scope applied, hooks logged.
+* Module recognised by LSPosed, scope applied, module log shows it is active.
 * "Dinamik görüntü açık" banner shown in the viewfinder.
 * Live Photo capture and playback confirmed working.
 
@@ -56,8 +52,8 @@ Pretty / Portrait mode has not been tested separately.
 
 ## ⚠️ Hardware & Notes
 * Only the RedMagic 11 Pro (NX809J) is verified.
-* If a camera update renames Config or its methods, hooks fail silently
-  (FAIL lines in the LSPosed log).
+* A camera app update may change how the feature gate is read; if the option stops
+  appearing, check the LSPosed log for the module's status lines.
 
 ## 🚀 Installation
 1. Requirements: root, Zygisk, LSPosed (Vector).
@@ -78,8 +74,8 @@ Pretty / Portrait mode has not been tested separately.
     Toolchain:     Termux ARM64 · OpenJDK 21
                    · aapt2 · d8 · apksigner
     Xposed API:    82 (legacy)
-    Hook target:   cn.nubia.camera.
-                   nubiacameraconfig.Config
+
+Source code is not published; prebuilt APKs are attached to the Releases page.
 
 ## ⚠️ Disclaimer & No Liability
 * **Use at your own risk.** Unofficial community module.

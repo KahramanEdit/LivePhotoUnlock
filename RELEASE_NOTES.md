@@ -4,7 +4,7 @@
 
 ## What's included
 - LSPosed (Vector) module, Xposed API 82 entry point.
-- Forces hasLivePhoto(), hasLivePhotoInFullSizeMode() and hasLivePhotoPrettyMutex() to true in cn.nubia.camera.nubiacameraconfig.Config.
+- Turns on the camera's Live Photo feature gates inside the camera process only.
 - Recommended scope: com.android.camera only.
 
 ## Verified
