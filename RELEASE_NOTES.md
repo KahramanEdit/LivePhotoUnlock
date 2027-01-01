@@ -1,7 +1,13 @@
-# v5.6 — LivePhoto Unlock
+# v6.0 — LivePhoto Unlock
 
 The module now covers the whole camera family: extra modes, longer exposure,
 higher ISO and 4K 120fps video.
+
+## What's new in v6.0
+
+- **In-app settings screen** — open **LivePhoto Unlock** from the app drawer to see every
+  unlocked feature as a toggle. All features are on by default; switch one off and the
+  camera app returns to its stock behaviour after a restart.
 
 ## What's new since v4.9
 

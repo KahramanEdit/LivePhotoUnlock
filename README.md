@@ -7,7 +7,7 @@
 [![Android](https://img.shields.io/badge/Android-16-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#)
 [![Device](https://img.shields.io/badge/Tested%20On-RedMagic%2011%20Pro%20(NX809J)-1428A0?style=for-the-badge)](#)
 [![Stack](https://img.shields.io/badge/Stack-LSPosed%20%2B%20Xposed-4B0082?style=for-the-badge)](#)
-[![Version](https://img.shields.io/badge/Version-5.6-111827?style=for-the-badge)](#)
+[![Version](https://img.shields.io/badge/Version-6.0-111827?style=for-the-badge)](#)
 [![Author](https://img.shields.io/badge/By-Clenix%20%2F%20Kahraman-111827?style=for-the-badge)](https://github.com/KahramanEdit)
 
 </div>
@@ -26,7 +26,7 @@ firmware or native library is modified.
 ## 🔄 Version
 
 ```text
-v5.6
+v6.0
 - Live Photo unlock (camera and full-size mode)
 - Selfie video flash + front flash colour picker
 - Manual Pro ISO up to 80.000
@@ -65,6 +65,14 @@ All changes are done at runtime, inside the camera process.
 * LSPosed (Vector) module, Xposed API 82 entry point.
 * Scope limited to the stock camera package.
 * Nothing is written to disk or to the APK.
+
+---
+
+## 🎛️ In-app settings
+
+The module ships its own settings screen (launcher icon **LivePhoto Unlock**).
+Every unlocked feature has a toggle; all are **on by default**. Turn one off and the
+camera app falls back to its stock behaviour on the next launch.
 
 ---
 
