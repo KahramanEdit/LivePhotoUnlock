@@ -1,9 +1,12 @@
-# v5.5 — LivePhoto Unlock
+# v5.6 — LivePhoto Unlock
 
 The module now covers the whole camera family: extra modes, longer exposure,
 higher ISO and 4K 120fps video.
 
 ## What's new since v4.9
+
+- **Street (Cadde) card is back** — it was briefly hidden by mistake; the real culprit was a different button style, now fixed. The street mode is visible in the family again.
+- **Moon (AY) card removed** — this device has no lunar native library; opening it crashed, so the card is kept off.
 
 - **4K 120fps video** — the 120fps option in the video tab is no longer greyed
   out once 4K is selected; real 3840x2160 @ 120fps recording verified.
@@ -26,7 +29,7 @@ higher ISO and 4K 120fps video.
 
 ## Removed on purpose
 
-- **Street (Cadde) card** — its popup button crashes the camera on this device.
+- **Moon (AY) card** — no lunar native library on this device.
 - **Super anti-shake button style** — the popup variant of the stabilisation
   button crashes on click, so the normal switch style is kept.
 

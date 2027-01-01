@@ -7,7 +7,7 @@
 [![Android](https://img.shields.io/badge/Android-16-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#)
 [![Device](https://img.shields.io/badge/Tested%20On-RedMagic%2011%20Pro%20(NX809J)-1428A0?style=for-the-badge)](#)
 [![Stack](https://img.shields.io/badge/Stack-LSPosed%20%2B%20Xposed-4B0082?style=for-the-badge)](#)
-[![Version](https://img.shields.io/badge/Version-5.5-111827?style=for-the-badge)](#)
+[![Version](https://img.shields.io/badge/Version-5.6-111827?style=for-the-badge)](#)
 [![Author](https://img.shields.io/badge/By-Clenix%20%2F%20Kahraman-111827?style=for-the-badge)](https://github.com/KahramanEdit)
 
 </div>
@@ -26,7 +26,7 @@ firmware or native library is modified.
 ## 🔄 Version
 
 ```text
-v5.5
+v5.6
 - Live Photo unlock (camera and full-size mode)
 - Selfie video flash + front flash colour picker
 - Manual Pro ISO up to 80.000
@@ -60,6 +60,7 @@ All changes are done at runtime, inside the camera process.
 | Long exposure | Card hidden | Card visible |
 | 4K 120fps video | Option greyed out | Selectable, real 120fps |
 | Hidden camera cards | Not listed | Listed in the camera family |
+| Street mode | Card hidden | Card visible |
 
 * LSPosed (Vector) module, Xposed API 82 entry point.
 * Scope limited to the stock camera package.
