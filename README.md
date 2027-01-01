@@ -7,7 +7,7 @@
 [![Android](https://img.shields.io/badge/Android-16-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#)
 [![Device](https://img.shields.io/badge/Tested%20On-RedMagic%2011%20Pro%20(NX809J)-1428A0?style=for-the-badge)](#)
 [![Stack](https://img.shields.io/badge/Stack-LSPosed%20%2B%20Xposed-4B0082?style=for-the-badge)](#)
-[![Version](https://img.shields.io/badge/Version-4.9-111827?style=for-the-badge)](#)
+[![Version](https://img.shields.io/badge/Version-5.5-111827?style=for-the-badge)](#)
 [![Author](https://img.shields.io/badge/By-Clenix%20%2F%20Kahraman-111827?style=for-the-badge)](https://github.com/KahramanEdit)
 
 </div>
@@ -26,12 +26,14 @@ firmware or native library is modified.
 ## 🔄 Version
 
 ```text
-v4.9
+v5.5
 - Live Photo unlock (camera and full-size mode)
 - Selfie video flash + front flash colour picker
 - Manual Pro ISO up to 80.000
 - Night mode card visible in the camera family
 - Long exposure mode card visible in the camera family
+- 4K 120fps video option
+- All hidden camera mode cards and feature switches enabled
 ```
 
 ---
@@ -56,6 +58,8 @@ All changes are done at runtime, inside the camera process.
 | Pro ISO | Capped at 25.600 | Up to 80.000 |
 | Night mode | Card hidden | Card visible |
 | Long exposure | Card hidden | Card visible |
+| 4K 120fps video | Option greyed out | Selectable, real 120fps |
+| Hidden camera cards | Not listed | Listed in the camera family |
 
 * LSPosed (Vector) module, Xposed API 82 entry point.
 * Scope limited to the stock camera package.
@@ -71,6 +75,8 @@ All changes are done at runtime, inside the camera process.
 * **Pro ISO** — extended ISO ladder for manual night shots.
 * **Night mode** — the separate night shooting mode from the camera family.
 * **Long exposure** — the long exposure mode with its own seconds slider.
+* **4K 120fps** — 120fps recording in the video tab.
+* **Every hidden card** — the full set of camera family modes and switches.
 
 ---
 

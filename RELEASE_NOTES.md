@@ -1,32 +1,42 @@
-# v4.9 — LivePhoto Unlock
+# v5.5 — LivePhoto Unlock
 
-A big update over v1.3: the module now goes well beyond Live Photo.
+The module now covers the whole camera family: extra modes, longer exposure,
+higher ISO and 4K 120fps video.
 
-## What's new since v1.3
+## What's new since v4.9
 
-- **Pro ISO** — the manual ISO ladder is extended up to 80.000.
-- **Night mode** — the separate night shooting mode is now visible in the camera family.
-- **Long exposure** — the long exposure mode (with its own seconds slider) is now
-  visible in the camera family.
-- **Selfie flash colour picker** — pick any colour for the front flash, right next
-  to the flash button.
-- **Selfie video flash** — full screen white flash, toggles cleanly on and off.
-- **Live Photo** — still unlocked, camera and full-size mode.
+- **4K 120fps video** — the 120fps option in the video tab is no longer greyed
+  out once 4K is selected; real 3840x2160 @ 120fps recording verified.
+- **Every hidden camera card** — sunset, cartoon, monochrome, art camera, star
+  burst, smart vision, moon, freeze frame, Hitchcock, vlog, trajectory, zoom
+  blur, video night, multi camera and the rest of the family are now visible.
+- **Extra camera switches** — HDR variants, noise reduction, watermarks, selfie
+  preview torch and the other feature toggles are enabled.
+- **Wildcard guards** — several fixes so the newly exposed features can't crash
+  the camera.
 
-## Fixed
+## Kept from v4.9
 
-- Long exposure is done through the dedicated long exposure mode instead of the
-  night mode; the night mode keeps its automatic exposure and no longer stalls
-  while saving.
-- Front flash button state no longer sticks after pressing.
+- **Pro ISO** — manual ISO ladder up to 80.000.
+- **Night mode** — the separate night shooting mode card.
+- **Long exposure** — the long exposure mode with its own seconds slider.
+- **Selfie flash colour picker** — any colour for the front flash.
+- **Selfie video flash** — full screen white flash.
+- **Live Photo** — camera and full-size mode.
+
+## Removed on purpose
+
+- **Street (Cadde) card** — its popup button crashes the camera on this device.
+- **Super anti-shake button style** — the popup variant of the stabilisation
+  button crashes on click, so the normal switch style is kept.
 
 ## Notes
 
-- Only the camera app is affected. Everything is runtime, nothing on disk.
-- If a camera app update changes the internals, some features may silently stop
-  working; check the module log.
-- The APK is signed with a different key than v1.x — if the install is refused,
-  uninstall the old module first.
+- Only the camera app is affected. Runtime only, nothing on disk.
+- Some modes may still show a black preview if the hardware does not provide a
+  profile for them; they are safe to ignore or hide from the family editor.
+- Signed with a different key than v1.x — if the install is refused, uninstall
+  the old module first.
 
 ## Install
 
